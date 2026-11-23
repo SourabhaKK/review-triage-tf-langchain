@@ -3,7 +3,7 @@ requires = ["hatchling==1.27.0", "hatch-vcs==0.5.0"]
 build-backend = "hatchling.build"
 
 [project]
-name = "project_name"
+name = "review_triage_tf_langchain"
 description = "One-line description."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -28,7 +28,7 @@ source = "vcs"
 raw-options = { fallback_version = "0.0.0" }
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/project_name"]
+packages = ["src/review_triage_tf_langchain"]
 
 [tool.ruff]
 line-length = 120

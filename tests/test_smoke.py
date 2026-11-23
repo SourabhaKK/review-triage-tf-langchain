@@ -1,8 +1,8 @@
 """Smoke test: the package imports and has a version string."""
 
-import project_name
+import review_triage_tf_langchain
 
 
 def test_package_has_a_version():
-    assert isinstance(project_name.__version__, str)
-    assert project_name.__version__
+    assert isinstance(review_triage_tf_langchain.__version__, str)
+    assert review_triage_tf_langchain.__version__

@@ -4,7 +4,7 @@
 scheme: semver
 start_version: 0.1.0            # used when the repo has no v* tag yet
 mode: tag                       # the version is the latest vX.Y.Z tag; no version file is committed
-trigger: manual                 # the scaffold sets the trigger for the profile (monthly: every_merge)
+trigger: every_merge            # the scaffold sets the trigger for the profile (monthly: every_merge)
 weekly_day: Sunday              # used when trigger is weekly
 freeze_after: null              # ISO date; no releases after it (the scaffold sets it for hackathons)
 highest_wins: true              # several changes since the last tag: highest level wins

@@ -1,6 +1,6 @@
-# project_name
+# review-triage-tf-langchain
 
-One-line description. Replace this line.
+Train a TensorFlow sentiment model on IMDB reviews and route reviews through a LangChain chain that drafts replies.
 
 ## Status
 

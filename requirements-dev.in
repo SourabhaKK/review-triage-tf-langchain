@@ -1,0 +1,7 @@
+# Dev tools. Regenerate the lock the same way as requirements.in (see there).
+-r requirements.in
+mypy
+pytest
+ruff
+types-pyyaml
+pip-audit

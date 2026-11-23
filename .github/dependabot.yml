@@ -1,0 +1,28 @@
+# Dependabot opens a pull request when a dependency has a newer version, which is also how
+# security fixes arrive. Nothing merges by itself: each pull request must pass CI and the owner merges.
+# Put "ignore" rules here, not in pull request comments.
+version: 2
+updates:
+  # Python packages: version-update pull requests are off (limit 0). Dependabot edits pyproject.toml and
+  # requirements.in but cannot regenerate the hashed lock files made by `uv pip compile`, so its pull
+  # requests change nothing that is installed. Updates go through a lock-update script instead.
+  # Dependabot security alerts still work; a security pull request would also need the lock to be refreshed.
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 0
+    commit-message:
+      prefix: "chore(deps)"
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    # Wait two weeks after a release before proposing it, the same age rule as the Python lock files.
+    cooldown:
+      default-days: 14
+    commit-message:
+      prefix: "chore(ci)"

@@ -1,0 +1,7 @@
+# Runtime dependencies. Keep in step with [project].dependencies in pyproject.toml.
+# scripts/bump_version.py imports pyyaml and pydantic, and httpx (lazily, in its GitHub client).
+# Regenerate the lock (only packages at least two weeks old) with the update script in agent-ops:
+#   python scripts/update_locks.py --target template
+httpx
+pydantic
+pyyaml

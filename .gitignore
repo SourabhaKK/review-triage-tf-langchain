@@ -1,0 +1,34 @@
+# Secrets. Keep .env.example tracked.
+.env
+.env.*
+!.env.example
+
+# Keys and credentials must never be committed
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*.json
+service-account*.json
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build output
+build/
+dist/
+*.egg-info/
+
+# Local-only Claude Code settings
+.claude/settings.local.json
+
